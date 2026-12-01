@@ -16,4 +16,4 @@ demo = gr.Interface(
     outputs=gr.Label(num_top_classes=3),
     
 )
-demo.launch(share=True)
+demo.launch()
