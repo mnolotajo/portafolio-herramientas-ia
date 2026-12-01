@@ -30,9 +30,8 @@ demo = gr.Interface(
     outputs=[gr.Label(num_top_classes=3, label="Lo que ve el modelo"),              
 gr.Textbox(label="Tiempo")],
     title="¿Qué hay en la foto?",
-    description="MobileNetV2 (14 MB) publicado en un Space de Hugging Face. Conoce 1,000 
-categorías de ImageNet, con nombres en inglés.",
+    description="MobileNetV2 (14 MB) publicado en un Space de Hugging Face. Conoce 1,000 categorías de ImageNet, con nombres en inglés.",
     examples=ejemplos,
     cache_examples=False,
 )
-demo.launch(share=True)
+demo.launch()
